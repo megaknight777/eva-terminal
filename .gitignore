@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# личное: данные, настройки и ключи не должны попасть в репозиторий
+data.json*
+undo.json
+sent.json
+config.json
+telegram.json
+.env

@@ -1,0 +1,13 @@
+{
+ "assistant": "Ева",
+ "about": "Учусь и работаю, лучше всего думаю по утрам.",
+ "currency": "₸",
+ "workout_days": [0, 2, 4],
+ "help_lines": "телефон доверия твоей страны, при угрозе жизни 112",
+ "watch": ["linux", "python"],
+ "feeds": {
+  "айти": ["https://www.opennet.ru/opennews/opennews_all_utf.rss", "https://habr.com/ru/rss/news/"],
+  "ии": ["https://habr.com/ru/rss/hubs/artificial_intelligence/articles/"],
+  "железо": ["https://habr.com/ru/rss/hubs/cpu/articles/"]
+ }
+}
